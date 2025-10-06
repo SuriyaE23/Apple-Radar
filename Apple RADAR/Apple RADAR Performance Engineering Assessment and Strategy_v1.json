@@ -1,0 +1,40 @@
+{
+  "Issues": [
+    {
+      "Title": "bugreport.apple.com sticky session is not sticky till Database.",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "opaqueToken and kerberosToken taking more time for response",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "Experiencing slowness on creating Problem in NNPF format",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "Attachment downloads via API are very slow, under 200KB/s from Apple Park on wired network",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "Querying for tentpole=x or keyword=y is insanely slow, maybe never finishes",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "Slowness in Agile",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "Slow attachment uploads",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "D321/16G38: Why does it occasionally take soooo long to open bugs?",
+      "Category": "Infrastructure"
+    },
+    {
+      "Title": "D321/17A516: failed uploads start from the beginning",
+      "Category": "Infrastructure"
+    }
+  ]
+}
